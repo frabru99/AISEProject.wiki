@@ -1,7 +1,7 @@
 ## 📌 Navigation Wiki
 - [Home](Home)
 - [Innovation](Innovation)
-  - [Implementation Details](Innovation-Implementation)
+  - [Architecture](Architecture)
   - [Engineering Choices](Innovation-Engineering)
 - [Research](Research)
   - [Research Questions](Research-Questions)
