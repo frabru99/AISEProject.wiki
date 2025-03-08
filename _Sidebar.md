@@ -1,0 +1,12 @@
+## 📌 Navigation Wiki
+- [Home](Home)
+- [Innovation](Innovation)
+  - [Implementation Details](Innovation-Implementation)
+  - [Engineering Choices](Innovation-Engineering)
+- [Research](Research)
+  - [Research Questions](Research-Questions)
+  - [Experimental Results](Research-Results)
+  - [Proposed Solution](Research-Solution)
+- [API Documentation](API)
+- [Setup Guide](Setup)
+- [FAQ](FAQ)
