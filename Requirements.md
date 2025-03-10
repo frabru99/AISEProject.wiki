@@ -13,4 +13,4 @@ Here's a table that shows the functional and non-functional requirements for our
 |--------|-----------------------------|
 | RNF1   | The system must be able to give grounded responses.                                                 |
 | RNF2   | The system must be robust.                                                                          |
-| RNF3   | The system must be fair in terms of the answer provided.                                            |
+| RNF3   | The system must transparently provide the decision-making process                                   |
