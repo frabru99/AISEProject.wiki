@@ -1,7 +1,7 @@
 ## 📌 Navigation Wiki
 - [Home](Home)
 - [Innovation](Innovation)
-  - [Architecture & Technologies](Architecture & Technologies)
+  - [Architecture/Technologies](Architecture/Technologies)
   - [Requirements](Requirements)
 - [Research](Research)
   - [Research Questions](Research-Questions)
