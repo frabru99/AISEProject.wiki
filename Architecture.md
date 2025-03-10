@@ -1,4 +1,4 @@
-## Architectural Overview
+## Architecture Overview
 
 Let us recall our goal: we aim to create a tool that can assist users in summarizing and verifying whether the terms and conditions of websites and services comply with the GDPR. The decisions and engineering process behind the development of the tool have been documented in another document (link, if available); below, we will instead outline the architectural solution adopted and the results obtained through a small testing campaign. The architecture is as follows:
 
@@ -27,14 +27,4 @@ Overall, LightPrivacy combines graph-based search techniques with artificial int
 ## Block Diagram (last version)
 ![BD_v1 1 0](https://github.com/user-attachments/assets/af8df498-4bbf-4c5e-a65a-24e150ad1718)
 
-The updated diagram represents version **1.1.0** of the **LightPrivacy** system architecture, incorporating a **Retrieval-Augmented Generation (RAG)** framework with additional model support.
-
-At its core, **LightPrivacy** provides a **web interface** for user interaction and is connected to **LightRAG**, which manages the insertion and querying of knowledge using a **Knowledge Base**. LightRAG also caches responses using a JSON-based key-value store.
-
-The **RAG** module is responsible for structured knowledge retrieval through a **Knowledge Graph**, storing various forms of processed text and relationships in JSON files. It supports **knowledge graph queries** and serves as a key component in retrieving relevant information.
-
-For language model inference, the system relies on **Ollama**, which acts as a **REST-based** interface for executing chat-based interactions. The processing is handled by two different LLMs: **Llama3.1** and **DeepSeek-R1**. Llama3.1 has **8 billion parameters** with a maximum token size of **32,768**, whereas DeepSeek-R1 also has **8 billion parameters** but offers an extended **context length of 1,310,072 tokens** and an **embedding length of 4,096**.
-
-To enhance retrieval and semantic search capabilities, the system uses **nomic-embed-text**, an embedding model with a **768-dimensional embedding space** and a **maximum token size of 8,192**. This component aids in structuring and indexing knowledge for efficient retrieval.
-
-The introduction of **DeepSeek-R1** in this version suggests an improvement in handling **longer-context reasoning** and **enhanced embedding capabilities**, allowing for more efficient knowledge-based interactions. This architecture is designed to offer a **scalable and efficient AI-powered knowledge retrieval system**.
+The main difference with respect to the previous diagram is the introduction of **DeepSeek-R1**, which suggests an improvement in handling **longer-context reasoning** and **enhanced embedding capabilities**, allowing for more efficient knowledge-based interactions. This architecture is designed to offer a **scalable and efficient AI-powered knowledge retrieval system**.
