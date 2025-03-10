@@ -1,9 +1,8 @@
 ## 📌 Navigation Wiki
 - [Home](Home)
 - [Innovation](Innovation)
-  - [Architecture](Architecture)
+  - [Architecture & Technologies](Architecture & Technologies)
   - [Requirements](Requirements)
-  - [Engineering Choices](Innovation-Engineering)
 - [Research](Research)
   - [Research Questions](Research-Questions)
   - [Experimental Results](Research-Results)
