@@ -1,13 +1,13 @@
 Here's a table that shows the functional and non-functional requirements for our system.
 
-### Requisiti Funzionali
+### Functional Requirements
 
 | *Code* | **Requirement Description** |
 |--------|-----------------------------|
 | RF1    | The system must allow the user to enter a terms and conditions (T&C) document in plain text format. |
 | RF2    | The system must allow the user to make specific requests on the text entered. |
 
-### Requisiti Non Funzionali
+### Non-Functional Requirements
 
 | *Code* | **Requirement Description** |
 |--------|-----------------------------|
