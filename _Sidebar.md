@@ -4,7 +4,6 @@
   - [Requirements](Requirements)
   - [Architecture](Architecture)
     - [Diagrams](Diagrams)
-- [Research](Research)
+- [Research]
   - [Research Report](Research-Report)
-  - [Experimental Results](Research-Results)
 - [API Documentation](API)
