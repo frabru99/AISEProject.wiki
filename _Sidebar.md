@@ -1,11 +1,10 @@
 ## 📌 Navigation Wiki
 - [Home](Home)
 - [Innovation](Innovation)
+  - [Requirements](Requirements)
   - [Architecture](Architecture)
     - [Diagrams](Diagrams)
-  - [Requirements](Requirements)
 - [Research](Research)
-  - [Research Questions](Research-Questions)
+  - [Research Thesis](Research-Thesis)
   - [Experimental Results](Research-Results)
-  - [Proposed Solution](Research-Solution)
 - [API Documentation](API)
