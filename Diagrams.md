@@ -16,6 +16,4 @@ The main difference with respect to the previous diagram is the introduction of 
 # UML
 ![seq_diag_1 0 0](https://github.com/user-attachments/assets/40c9128b-3481-49e1-b10d-8e6759f6b1a6)
 
-![seq_diag_1 1 0](https://github.com/user-attachments/assets/eed9c603-1ed7-4e25-b573-f1cf99fbdd15)
-
 These two diagrams describe the workflow of a generic user interation with LightPrivacy: as previously mentioned, the 1.1.0 version differs from the oldest (1.0.0) due to the use of a LLM Reasoner in order to evaluate the LLM's response.
