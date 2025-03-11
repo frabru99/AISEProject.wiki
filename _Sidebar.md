@@ -1,9 +1,9 @@
 ## 📌 Navigation Wiki
 - [Home](Home)
-- [Innovation](Innovation)
+- Innovation
   - [Requirements](Requirements)
   - [Architecture](Architecture)
     - [Diagrams](Diagrams)
-- [Research]
+- Research
   - [Research Report](Research-Report)
 - [API Documentation](API)
