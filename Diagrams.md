@@ -12,3 +12,10 @@ Overall, LightPrivacy combines graph-based search techniques with artificial int
 ![BD_v1 1 0](https://github.com/user-attachments/assets/af8df498-4bbf-4c5e-a65a-24e150ad1718)
 
 The main difference with respect to the previous diagram is the introduction of **DeepSeek-R1**, which suggests an improvement in handling **longer-context reasoning** and **enhanced embedding capabilities**, allowing for more efficient knowledge-based interactions. This architecture is designed to offer a **scalable and efficient AI-powered knowledge retrieval system**.
+
+# UML
+![seq_diag_1 0 0](https://github.com/user-attachments/assets/40c9128b-3481-49e1-b10d-8e6759f6b1a6)
+
+![seq_diag_1 1 0](https://github.com/user-attachments/assets/eed9c603-1ed7-4e25-b573-f1cf99fbdd15)
+
+These two diagrams describe the workflow of a generic user interation with LightPrivacy: as previously mentioned, the 1.1.0 version differs from the oldest (1.0.0) due to the use of a LLM Reasoner in order to evaluate the LLM's response.
