@@ -1,5 +1,5 @@
 # SysML
-#####  Block Diagram (first version)
+####  Block Diagram (first version)
 ![BD_v1 0 0](https://github.com/user-attachments/assets/64227f36-e47e-47f7-9f04-53f667f7db7d)
 
 The diagram represents the architecture of **LightPrivacy**, a Retrieval-Augmented Generation (RAG) system that integrates language models and a web interface for user interaction. At its core, **LightRAG** manages knowledge insertion and querying through a Knowledge Base, storing generated responses in a JSON cache. To process data, LightRAG relies on **RAG**, a module that utilizes a Knowledge Graph to structure information and handles JSON files containing documents, text chunks, and entity relationships.
@@ -14,6 +14,10 @@ Overall, LightPrivacy combines graph-based search techniques with artificial int
 The main difference with respect to the previous diagram is the introduction of **DeepSeek-R1**, which suggests an improvement in handling **longer-context reasoning** and **enhanced embedding capabilities**, allowing for more efficient knowledge-based interactions. This architecture is designed to offer a **scalable and efficient AI-powered knowledge retrieval system**.
 
 # UML
-![seq_diag_1 0 0](https://github.com/user-attachments/assets/40c9128b-3481-49e1-b10d-8e6759f6b1a6)
+## Sequence Diagram 1.0.0 version
+![1 0 0](https://github.com/user-attachments/assets/b84efd9e-9846-4bf6-b60a-13ed352aed1e)
+
+## Sequence Diagram 1.1.0 version
+![1 1 0](https://github.com/user-attachments/assets/639ef9b0-ea92-4d0f-8b37-1c43ac74e9b6)
 
 These two diagrams describe the workflow of a generic user interation with LightPrivacy: as previously mentioned, the 1.1.0 version differs from the oldest (1.0.0) due to the use of a LLM Reasoner in order to evaluate the LLM's response.
