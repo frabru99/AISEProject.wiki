@@ -2,15 +2,15 @@
 
 While the section dedicated to innovation focuses on the process of creating and developing our system, this section presents a concise study of the problem at hand. The central questions guiding this research are:
 
-- How can we make a **Large Language Model (LLM)** more **explainable **?
-- How do we verify if the reasoning of an LLM is **faithful **and **causally consistent**?
+- How can we make a **Large Language Model (LLM)** more **explainable**?
+- How do we verify if the reasoning of an LLM is **faithful** and **causally consistent**?
 
 In the context of **explainability**, our goal is to investigate methodologies that allow users to not only see the outputs of an LLM but also understand the underlying processes and logic that led to those outputs. This involves addressing the so-called **"black-box"** nature of LLMs, making them more transparent in their reasoning.
 
 On the other hand, ensuring that the **reasoning is faithful** means that the LLM's outputs should accurately reflect the information and logic presented during the process. Moreover, **causal consistency** involves ensuring that the model’s reasoning follows a **coherent, causal structure**, where the response is derived from the correct set of assumptions and reasoning steps, rather than spurious or inconsistent influences.
 
 ### Correlation vs Causation in Inference
-In causal inference, it is crucial to distinguish between **correlation **and **causality**. The mathematical definition P(Y|do(X)) provides the tool to make this distinction.
+In causal inference, it is crucial to distinguish between **correlation** and **causality**. The mathematical definition P(Y|do(X)) provides the tool to make this distinction.
 
 - **Correlation** (P(Y|X)): This denotes that two variables X and Y tend to vary together, but does not indicate any causal relationship.
 
