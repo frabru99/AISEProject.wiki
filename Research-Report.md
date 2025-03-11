@@ -65,3 +65,5 @@ Finally, an attached **thesis** presents the experiments and observations conduc
 - The challenges encountered
 - The methodologies employed
 - The conclusions drawn from the data
+
+[📄 Leggi il documento](https://github.com/frabru99/AISEProject/raw/main/docs/Research_report.pdf)
