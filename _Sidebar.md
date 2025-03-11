@@ -2,6 +2,7 @@
 - [Home](Home)
 - [Innovation](Innovation)
   - [Architecture](Architecture)
+    - [Diagrams](Diagrams)
   - [Requirements](Requirements)
 - [Research](Research)
   - [Research Questions](Research-Questions)
