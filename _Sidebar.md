@@ -5,6 +5,6 @@
   - [Architecture](Architecture)
     - [Diagrams](Diagrams)
 - [Research](Research)
-  - [Research Thesis](Research-Thesis)
+  - [Research Report](Research-Thesis)
   - [Experimental Results](Research-Results)
 - [API Documentation](API)
